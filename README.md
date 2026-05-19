@@ -1,10 +1,11 @@
 # NebulaPay
 
-> **TRAINING MATERIAL ONLY — INTENTIONALLY FLAWED.**
-> This codebase is part of an internal IT Audit case study. It contains
-> deliberate weaknesses (design and code) that mirror common SOX ITGC /
-> ITAC findings and OWASP Top 10 patterns. **Do not deploy.** Do not
-> reuse snippets in production projects.
+> **ASSESSMENT MATERIAL ONLY — INTENTIONALLY FLAWED.**
+> This codebase is part of an internal IT Audit assessment case used to
+> evaluate candidates for the IT Audit team. It contains deliberate
+> weaknesses (design and code) that mirror common SOX ITGC / ITAC
+> findings and OWASP Top 10 patterns. **Do not deploy.** Do not reuse
+> snippets in production projects.
 
 NebulaPay is a small internal digital wallet used by employees of
 Mercado Libre / Mercado Livre to manage corporate per-diem balances and
